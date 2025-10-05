@@ -4,6 +4,23 @@
 
 import os
 import shutil
+import tkinter as tk
+from tkinter.scrolledtext import ScrolledText
+from tkinter import messagebox
+
+# Create the main application window
+root = tk.Tk()
+root.title("File Organizer")
+root.geometry("600x400")
+root.resizable(True, False)
+root.configure(bg="#5e5c5c")
+text_area = ScrolledText(
+    root, wrap=tk.WORD, width=70, height=20, bg="#ffffff", fg="#000000"
+)
+text_area.pack(pady=20)
+text_area.insert(tk.END, "File Organizer started...\n")
+root.update()
+root.update_idletasks()
 
 # Define folder to organize
 target_folder = input("Enter the path of the folder to organize: ")
